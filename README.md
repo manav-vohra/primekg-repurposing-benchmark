@@ -2,7 +2,7 @@
 
 CPU-only historical-result reproduction for **From Complementarity to Actionability:
 Observability and Cost-Aware Routing in Drug Repurposing**, submitted to the NeurIPS
-2026 AI4DD workshop. This package recomputes supported analyses from verified frozen
+2026 AI4DD workshop in Sydney, Australia. This package recomputes supported analyses from verified frozen
 disease-level expert metrics. It does not retrain experts or open the sealed META_TEST.
 
 ## Install and reproduce
